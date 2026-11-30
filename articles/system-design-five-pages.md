@@ -1,5 +1,5 @@
 ---
-title: "Xでブックマーク1万4000件を超えた「システム設計の5ページ」を読んだ"
+title: "『System Design in Five Pages』を読んだ"
 emoji: "📐"
 type: "tech"
 topics: ["システム設計", "アーキテクチャ", "バックエンド", "データベース", "キャッシュ"]
