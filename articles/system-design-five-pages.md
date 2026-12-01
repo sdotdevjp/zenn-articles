@@ -3,7 +3,7 @@ title: "『System Design in Five Pages』を読んだ"
 emoji: "📐"
 type: "tech"
 topics: ["システム設計", "アーキテクチャ", "バックエンド", "データベース", "キャッシュ"]
-published: false
+published: true
 ---
 
 X で流れてきた「system design in 5 pages」という投稿を読みました。
